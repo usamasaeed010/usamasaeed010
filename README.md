@@ -1,182 +1,47 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--              GITHUB PROFILE README — USAMA SAEED              -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<a href="https://usama-appdev.netlify.app/"><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Usama Saeed, senior mobile app developer. Flutter, Kotlin and Jetpack Compose apps, from architecture to the App Store and Google Play."></picture></a>
 
-<div align="center">
+<a href="https://usama-appdev.netlify.app/"><img src="assets/portfolio.webp" height="42" alt="View portfolio"></a>&nbsp; <a href="https://www.linkedin.com/in/usama-saeed-61205b207/"><img src="assets/linkedin.webp" height="42" alt="LinkedIn"></a>&nbsp; <a href="mailto:srndrddev@gmail.com"><img src="assets/email.webp" height="42" alt="Email me"></a>
 
-<!-- Animated Typing Header -->
-<a href="https://github.com/usamasaeed010">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Usama+Saeed+%F0%9F%91%8B;Full-Stack+Mobile+Developer+%F0%9F%9A%80;8%2B+Years+of+Building+Products+%F0%9F%94%A5;Open+Source+%26+SaaS+Enthusiast+%F0%9F%8C%9F" alt="Typing SVG" />
-</a>
+I'm a senior mobile engineer in Lahore with 8+ years of experience, building product apps at ZeeTech. I own features end to end: architecture, state management, API integration, UI and the store release. Most of that work is in **Flutter**, with **Kotlin and Jetpack Compose** for native Android and Android TV, and **SwiftUI** when an app is iOS only.
 
-<br/>
+## Selected work
 
-<!-- Social Badges Row -->
 <p>
-  <a href="https://www.linkedin.com/in/usama-saeed-61205b207/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>&nbsp;
-  <a href="mailto:usaeed42011@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>&nbsp;
-  <a href="https://nxtedgesolution.com/">
-    <img src="https://img.shields.io/badge/Portfolio-nxtedgesolution.com-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/>
-  </a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=usamasaeed010&label=Profile+Views&color=58a6ff&style=for-the-badge" alt="Profile Views"/>
+<a href="https://apps.apple.com/app/go-jetter/id6749515142"><img src="assets/apps/go-jetter.webp" width="420" alt="Go Jetter: Dubai tours and safaris, booked and paid in-app"></a>
+<a href="https://apps.apple.com/app/daftarkhwan/id6752734292"><img src="assets/apps/daftarkhwan.webp" width="420" alt="Daftarkhwan: coworking memberships and meeting room bookings"></a>
+<a href="https://calri.app/"><img src="assets/apps/calri.webp" width="420" alt="CALRI: snap a meal and get its calories and macros"></a>
+<a href="https://usama-appdev.netlify.app/#work"><img src="assets/apps/wakandarides.webp" width="420" alt="WakandaRides: city-to-city ride sharing for Canada, in English and French"></a>
+<a href="https://www.ambiently.app/"><img src="assets/apps/ambiently.webp" width="420" alt="Ambiently: live venue clips, so you know the vibe before you go"></a>
+<a href="https://usama-appdev.netlify.app/#work"><img src="assets/apps/apex.webp" width="420" alt="APEX: Android TV streaming client in Jetpack Compose"></a>
+<a href="https://github.com/usamasaeed010/pocket_karcha"><img src="assets/apps/pocket-karcha.webp" width="420" alt="Pocket Karcha: expense tracker for Pakistan, in Urdu and English"></a>
+<a href="https://usama-appdev.netlify.app/#work"><img src="assets/apps/fruchtbars.webp" width="420" alt="FruchtBars: warehouse packing with line-by-line barcode scans"></a>
 </p>
 
-</div>
+| App | Platform | Built with | See it |
+| :-- | :-- | :-- | :-- |
+| **Go Jetter** | iOS, Android | Flutter, GetX, Firebase, Stripe, Maps | [App Store](https://apps.apple.com/app/go-jetter/id6749515142) · [Google Play](https://play.google.com/store/apps/details?id=com.gojetter.travel) |
+| **Daftarkhwan** | iOS, Android | Flutter, Firebase, REST API | [App Store](https://apps.apple.com/app/daftarkhwan/id6752734292) · [Google Play](https://play.google.com/store/apps/details?id=com.daftarkhwan) |
+| **CALRI** | iOS | SwiftUI, Core ML, Vision, HealthKit | [App Store](https://apps.apple.com/app/id6752805774) · [Website](https://calri.app/) |
+| **WakandaRides** | iOS, Android | Flutter, Riverpod, Google Maps, Firebase | [Screens](https://usama-appdev.netlify.app/#work) |
+| **Ambiently** | iOS, Android | Flutter, GetX, Supabase, Google Maps | [Website](https://www.ambiently.app/) |
+| **APEX** | Android TV | Kotlin, Jetpack Compose, WorkManager | [Screens](https://usama-appdev.netlify.app/#work) |
+| **Pocket Karcha** | iOS, Android | Flutter, Riverpod, Firebase, Supabase | [Source](https://github.com/usamasaeed010/pocket_karcha) |
+| **FruchtBars** | iOS, Android | Flutter, Riverpod, WooCommerce, Hive | [Screens](https://usama-appdev.netlify.app/#work) |
 
----
+## What I work with
 
-## 🧬 About Me
+<table>
+<tr><td><b>Mobile</b></td><td>Flutter (Dart), Kotlin, Jetpack Compose, Android TV, SwiftUI, Material 3</td></tr>
+<tr><td><b>Architecture</b></td><td>Clean Architecture, MVVM and MVI, Riverpod, GetX, BLoC, Coroutines and Flow, offline-first</td></tr>
+<tr><td><b>Backend</b></td><td>Firebase, Supabase, REST with Dio, FCM push, WooCommerce APIs</td></tr>
+<tr><td><b>Product features</b></td><td>Maps and live tracking, payments, bookings, role-based auth, barcode scanning, camera and HealthKit</td></tr>
+</table>
 
-```yaml
-name:        Usama Saeed
-location:    Lahore, Pakistan 🌍
-role:        Full-Stack Mobile Developer
-company:     NxtEdgeSolution / Freelance
-experience:  8+ Years
-focus:       Building scalable products & contributing to open source
+## Code you can read
 
-currently:
-  - 🔭 Working on   → Bitely
-  - 🌱 Learning     → Rust · Web3 · System Design
-  - 👯 Collaborate  → Open Source & SaaS Products
-  - 💬 Ask me about → Dart · Flutter · Firebase · Cloud Architecture
-  - ⚡ Fun fact     → I debug with console.log and I'm not ashamed
-```
+The client apps above are closed source. These two are open:
 
----
+- [**pocket_karcha**](https://github.com/usamasaeed010/pocket_karcha): the expense tracker. Feature-first Flutter with Riverpod, Firebase Auth, Firestore and Supabase Storage.
+- [**usama_portfolio**](https://github.com/usamasaeed010/usama_portfolio): my portfolio site, in React and Vite.
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-**Mobile & Frontend**
-
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Backend & Cloud**
-
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=usamasaeed010&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=usamasaeed010&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=ff6b6b&currStreakLabel=58a6ff" alt="GitHub Streak"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=usamasaeed010&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&layout=compact&langs_count=8" alt="Top Languages"/>
-<img width="49%" src="https://github-profile-trophy.vercel.app/?username=usamasaeed010&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=4" alt="Trophies"/>
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-> 📌 Replace `REPO_NAME_1` – `REPO_NAME_4` below with your actual public repository names.
-
-<a href="https://github.com/usamasaeed010/REPO_NAME_1">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=usamasaeed010&repo=REPO_NAME_1&theme=github_dark&hide_border=true&bg_color=161b22&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-</a>
-<a href="https://github.com/usamasaeed010/REPO_NAME_2">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=usamasaeed010&repo=REPO_NAME_2&theme=github_dark&hide_border=true&bg_color=161b22&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-</a>
-
-<a href="https://github.com/usamasaeed010/REPO_NAME_3">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=usamasaeed010&repo=REPO_NAME_3&theme=github_dark&hide_border=true&bg_color=161b22&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-</a>
-<a href="https://github.com/usamasaeed010/REPO_NAME_4">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=usamasaeed010&repo=REPO_NAME_4&theme=github_dark&hide_border=true&bg_color=161b22&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-</a>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=usamasaeed010&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/usamasaeed010/usamasaeed010/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/usamasaeed010/usamasaeed010/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/usamasaeed010/usamasaeed010/output/github-snake.svg" />
-</picture>
-
-</div>
-
----
-
-## 💡 Dev Quote of the Day
-
-<div align="center">
-
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)](https://github.com/piyushsuthar/github-readme-quotes)
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<p>I'm always open to interesting conversations, collaboration, and new opportunities.</p>
-
-<a href="https://www.linkedin.com/in/usama-saeed-61205b207/">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>&nbsp;
-<a href="mailto:usaeed42011@gmail.com">
-  <img src="https://img.shields.io/badge/Drop_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>&nbsp;
-<a href="https://nxtedgesolution.com/">
-  <img src="https://img.shields.io/badge/Visit_Portfolio-nxtedgesolution.com-%23000000.svg?style=for-the-badge&logo=About.me&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=58a6ff&height=100&section=footer&animation=fadeIn" width="100%"/>
-
-</div>
+Have an app to build, or one that needs rescuing? [Write to me](mailto:srndrddev@gmail.com).
